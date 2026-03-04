@@ -1,0 +1,234 @@
+{
+  "TinyImageNet": {
+    "dataset": "TinyImageNet",
+    "timestamp": "20260303_195725",
+    "configuration": {
+      "num_classes": 10,
+      "nz": 256,
+      "bootstrap_iterations": 500,
+      "synthetic_samples_per_class": 1000,
+      "surrogate_epochs": 50,
+      "adv_train_epochs": 5,
+      "adv_eps": 0.03,
+      "test_eps": 0.03,
+      "batch_size": 64,
+      "finetune_samples": 5000,
+      "finetune_epochs": 50,
+      "test_subset_size": 250,
+      "max_train_per_class": 500,
+      "max_test_per_class": 50,
+      "pgd_iters": 40
+    },
+    "surrogate_parity": {
+      "accuracy": 0.8,
+      "agreement": 0.7799999713897705,
+      "model_size_mb": 81.27936553955078
+    },
+    "blackbox_original": {
+      "FGSM": {
+        "clean": 0.8,
+        "adv": 0.424
+      },
+      "PGD": {
+        "clean": 0.8,
+        "adv": 0.208
+      },
+      "BIM": {
+        "clean": 0.8,
+        "adv": 0.208
+      },
+      "MIM": {
+        "clean": 0.8,
+        "adv": 0.228
+      },
+      "CW": {
+        "clean": 0.8,
+        "adv": 0.264
+      },
+      "EAD": {
+        "clean": 0.8,
+        "adv": 0.284
+      },
+      "FGSM+PGD": {
+        "clean": 0.8,
+        "adv": 0.144
+      },
+      "PGD+CW": {
+        "clean": 0.8,
+        "adv": 0.124
+      },
+      "BIM+MIM": {
+        "clean": 0.8,
+        "adv": 0.104
+      },
+      "AutoAttack": {
+        "clean": 0.8,
+        "adv": 0.212
+      }
+    },
+    "post_defense": {
+      "Baseline (Undefended)": {
+        "FGSM": 0.424,
+        "PGD": 0.208,
+        "BIM": 0.216,
+        "MIM": 0.228,
+        "CW": 0.256,
+        "EAD": 0.308,
+        "FGSM+PGD": 0.14,
+        "PGD+CW": 0.12,
+        "BIM+MIM": 0.104,
+        "AutoAttack": 0.212
+      },
+      "Adv Train Only": {
+        "FGSM": 0.564,
+        "PGD": 0.484,
+        "BIM": 0.484,
+        "MIM": 0.488,
+        "CW": 0.572,
+        "EAD": 0.604,
+        "FGSM+PGD": 0.452,
+        "PGD+CW": 0.488,
+        "BIM+MIM": 0.412,
+        "AutoAttack": 0.432
+      },
+      "JPEG Only": {
+        "FGSM": 0.47600001096725464,
+        "PGD": 0.42800000309944153,
+        "BIM": 0.4399999976158142,
+        "MIM": 0.41999998688697815,
+        "CW": 0.5080000162124634,
+        "EAD": 0.48399999737739563,
+        "FGSM+PGD": 0.076,
+        "PGD+CW": 0.504,
+        "BIM+MIM": 0.076,
+        "AutoAttack": 0.076
+      },
+      "Bit-depth Only": {
+        "FGSM": 0.492000013589859,
+        "PGD": 0.42399999499320984,
+        "BIM": 0.4320000112056732,
+        "MIM": 0.41200000047683716,
+        "CW": 0.5120000243186951,
+        "EAD": 0.5120000243186951,
+        "FGSM+PGD": 0.492,
+        "PGD+CW": 0.492,
+        "BIM+MIM": 0.5,
+        "AutoAttack": 0.492
+      },
+      "JPEG + Adv Train": {
+        "FGSM": 0.044,
+        "PGD": 0.044,
+        "BIM": 0.044,
+        "MIM": 0.044,
+        "CW": 0.544,
+        "EAD": 0.544,
+        "FGSM+PGD": 0.044,
+        "PGD+CW": 0.544,
+        "BIM+MIM": 0.044,
+        "AutoAttack": 0.044
+      },
+      "Bit-depth + Adv Train": {
+        "FGSM": 0.528,
+        "PGD": 0.524,
+        "BIM": 0.528,
+        "MIM": 0.528,
+        "CW": 0.528,
+        "EAD": 0.528,
+        "FGSM+PGD": 0.532,
+        "PGD+CW": 0.532,
+        "BIM+MIM": 0.532,
+        "AutoAttack": 0.528
+      },
+      "Full Defense": {
+        "FGSM": 0.048,
+        "PGD": 0.048,
+        "BIM": 0.048,
+        "MIM": 0.048,
+        "CW": 0.644,
+        "EAD": 0.644,
+        "FGSM+PGD": 0.048,
+        "PGD+CW": 0.644,
+        "BIM+MIM": 0.048,
+        "AutoAttack": 0.048
+      }
+    },
+    "adaptive_attacks": {
+      "BPDA": 0.552,
+      "EOT": 0.552
+    },
+    "defense_transfer": {
+      "blackbox_clean": 0.8799999952316284,
+      "blackbox_from_original_surrogate": 0.38499999046325684,
+      "blackbox_from_defended_surrogate": 0.8799999952316284,
+      "transfer_improvement": 0.4950000047683716
+    },
+    "computational_costs": {
+      "total_queries": 146420,
+      "generator_training_time_sec": 308.56467270851135,
+      "adversarial_training_time_sec": 204.1308720111847,
+      "original_inference_latency_ms": 4.819517135620117,
+      "defended_inference_latency_ms": 12.41253137588501,
+      "latency_overhead_percent": 157.54719874624774,
+      "original_model_size_mb": 81.27936553955078,
+      "defended_model_size_mb": 81.27936553955078,
+      "robustness_gain_per_query": -1.0927468925010242e-06
+    },
+    "statistical_tests": {
+      "mean_original": 0.19160000026226043,
+      "mean_defended": 0.6876000058650971,
+      "95_ci_lower": 0.6779900032579899,
+      "95_ci_upper": 0.698400005698204,
+      "t_statistic": 77.56736470201666,
+      "p_value": 1.825447483503096e-90,
+      "is_significant": true,
+      "cohens_d": 10.124895514461139,
+      "bonferroni_corrected_alpha": 0.005,
+      "is_significant_bonferroni": true,
+      "n_comparisons": 10
+    },
+    "ablation_study": {
+      "Baseline (Undefended)": {
+        "PGD": 0.208,
+        "FGSM": 0.424,
+        "CW": 0.256,
+        "AutoAttack": 0.212
+      },
+      "Adv Train Only": {
+        "PGD": 0.484,
+        "FGSM": 0.564,
+        "CW": 0.572,
+        "AutoAttack": 0.432
+      },
+      "JPEG Only": {
+        "PGD": 0.42800000309944153,
+        "FGSM": 0.47600001096725464,
+        "CW": 0.5080000162124634,
+        "AutoAttack": 0.076
+      },
+      "Bit-depth Only": {
+        "PGD": 0.42399999499320984,
+        "FGSM": 0.492000013589859,
+        "CW": 0.5120000243186951,
+        "AutoAttack": 0.492
+      },
+      "JPEG + Adv Train": {
+        "PGD": 0.044,
+        "FGSM": 0.044,
+        "CW": 0.544,
+        "AutoAttack": 0.044
+      },
+      "Bit-depth + Adv Train": {
+        "PGD": 0.524,
+        "FGSM": 0.528,
+        "CW": 0.528,
+        "AutoAttack": 0.528
+      },
+      "Full Defense": {
+        "PGD": 0.048,
+        "FGSM": 0.048,
+        "CW": 0.644,
+        "AutoAttack": 0.048
+      }
+    }
+  }
+}
