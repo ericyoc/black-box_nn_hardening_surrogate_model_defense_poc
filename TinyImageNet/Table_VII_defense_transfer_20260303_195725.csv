@@ -1,0 +1,5 @@
+Evaluation,Accuracy
+Clean accuracy,0.8800
+PGD on original (no defense),0.3850
+Attacks from defended surrogate,0.8800
+Transfer improvement,+0.4950

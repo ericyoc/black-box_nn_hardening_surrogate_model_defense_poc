@@ -1,0 +1,4 @@
+Attack Sequence,Black-Box (Original),Defended Surrogate,Improvement
+FGSM+PGD,0.1440,0.0480,-0.0960
+PGD+CW,0.1240,0.6440,+0.5200
+BIM+MIM,0.1040,0.0480,-0.0560
