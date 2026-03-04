@@ -1,0 +1,114 @@
+====================================================================================================
+BLACK-BOX NEURAL NETWORK HARDENING - COMPREHENSIVE RESULTS SUMMARY
+Dataset: MNIST
+Timestamp: 20260217_230531
+====================================================================================================
+
+SURROGATE MODEL FIDELITY
+----------------------------------------------------------------------------------------------------
+Surrogate Test Accuracy: 0.9590
+Surrogate-BlackBox Agreement: 0.9610
+Model Size: 0.19 MB
+
+ORIGINAL BLACK-BOX PERFORMANCE (Baseline)
+----------------------------------------------------------------------------------------------------
+  FGSM                 Clean: 0.9860  Adversarial: 0.1320
+  PGD                  Clean: 0.9860  Adversarial: 0.0140
+  BIM                  Clean: 0.9860  Adversarial: 0.0380
+  MIM                  Clean: 0.9860  Adversarial: 0.0340
+  CW                   Clean: 0.9860  Adversarial: 0.9640
+  EAD                  Clean: 0.9860  Adversarial: 0.9620
+  FGSM+PGD             Clean: 0.9860  Adversarial: 0.9860
+  PGD+CW               Clean: 0.9860  Adversarial: 0.9860
+  BIM+MIM              Clean: 0.9860  Adversarial: 0.9860
+  AutoAttack           Clean: 0.9860  Adversarial: 0.9860
+
+DEFENDED SURROGATE PERFORMANCE (Hardened Clone)
+----------------------------------------------------------------------------------------------------
+  FGSM                 Defended: 0.9600  Improvement: +0.8280
+  PGD                  Defended: 0.9600  Improvement: +0.9460
+  BIM                  Defended: 0.9600  Improvement: +0.9220
+  MIM                  Defended: 0.9600  Improvement: +0.9260
+  CW                   Defended: 0.9600  Improvement: -0.0040
+  EAD                  Defended: 0.9600  Improvement: -0.0020
+  FGSM+PGD             Defended: 0.9600  Improvement: -0.0260
+  PGD+CW               Defended: 0.9600  Improvement: -0.0260
+  BIM+MIM              Defended: 0.9600  Improvement: -0.0260
+  AutoAttack           Defended: 0.9600  Improvement: -0.0260
+
+ADAPTIVE ATTACK RESULTS
+----------------------------------------------------------------------------------------------------
+  BPDA                 0.9600
+  EOT                  0.9600
+
+DEFENSE TRANSFER TO ORIGINAL BLACK-BOX
+----------------------------------------------------------------------------------------------------
+  Clean Accuracy: 0.9900
+  PGD from Original Surrogate: 0.0200
+  PGD from Defended Surrogate: 0.9900
+  Transfer Improvement: +0.9700
+
+COMPUTATIONAL COSTS
+----------------------------------------------------------------------------------------------------
+  Total Queries: 239,200
+  Generator Training Time: 37.22 sec
+  Adversarial Training Time: 25.31 sec
+  Original Inference Latency: 0.29 ms
+  Defended Inference Latency: 4.64 ms
+  Latency Overhead: 1504.51%
+  Original Model Size: 0.19 MB
+  Defended Model Size: 0.19 MB
+
+STATISTICAL SIGNIFICANCE TESTING
+----------------------------------------------------------------------------------------------------
+  Mean Original Accuracy: 0.9726
+  Mean Defended Accuracy: 0.9592
+  95% Confidence Interval: [0.9546, 0.9636]
+  t-statistic: -6.2961
+  p-value: 0.000000
+  Significant (p<0.05): True
+  Bonferroni Corrected Alpha: 0.005000
+  Significant (Bonferroni): True
+  Cohen's d Effect Size: -0.5863
+
+ABLATION STUDY
+----------------------------------------------------------------------------------------------------
+  Baseline (Undefended):
+    PGD: 0.0000
+    FGSM: 0.0000
+    CW: 0.4920
+    AutoAttack: 0.0000
+  Adv Train Only:
+    PGD: 0.0000
+    FGSM: 0.5260
+    CW: 0.9080
+    AutoAttack: 0.0000
+  JPEG Only:
+    PGD: 0.9700
+    FGSM: 0.9700
+    CW: 0.9700
+    AutoAttack: 0.9700
+  Bit-depth Only:
+    PGD: 0.9620
+    FGSM: 0.9680
+    CW: 0.9680
+    AutoAttack: 0.9420
+  JPEG + Adv Train:
+    PGD: 0.9600
+    FGSM: 0.9600
+    CW: 0.9600
+    AutoAttack: 0.9600
+  Bit-depth + Adv Train:
+    PGD: 0.9600
+    FGSM: 0.9720
+    CW: 0.9720
+    AutoAttack: 0.9520
+  Full Defense:
+    PGD: 0.9600
+    FGSM: 0.9600
+    CW: 0.9600
+    AutoAttack: 0.9600
+
+====================================================================================================
+END OF REPORT
+====================================================================================================

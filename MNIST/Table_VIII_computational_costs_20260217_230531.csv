@@ -1,0 +1,9 @@
+Metric,Value
+Total Queries,"239,200"
+Generator Training Time (sec),37.22
+Adversarial Training Time (sec),25.31
+Original Inference Latency (ms),0.29
+Defended Inference Latency (ms),4.64
+Latency Overhead (%),1504.51
+Original Model Size (MB),0.19
+Defended Model Size (MB),0.19

@@ -1,0 +1,8 @@
+Configuration,Clean_Acc,PGD_Acc,FGSM_Acc,AutoAttack_Acc
+Baseline (Undefended),0.0000,0.0000,0.0000
+Adv Train Only,0.0000,0.1120,0.0000
+JPEG Only,0.9440,0.9440,0.9440
+Bit-depth Only,0.9280,0.9380,0.9120
+JPEG + Adv Train,0.9740,0.9740,0.9740
+Bit-depth + Adv Train,0.9700,0.9820,0.9620
+Full Defense,0.9740,0.9740,0.9740

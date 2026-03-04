@@ -1,0 +1,228 @@
+{
+  "dataset": "MNIST",
+  "timestamp": "20260217_200002",
+  "configuration": {
+    "num_classes": 10,
+    "nz": 64,
+    "bootstrap_iterations": 300,
+    "synthetic_samples_per_class": 1000,
+    "surrogate_epochs": 20,
+    "adv_train_epochs": 5,
+    "adv_eps": 0.25,
+    "test_eps": 0.3,
+    "batch_size": 64,
+    "test_subset_size": 1000,
+    "pgd_iters": 10
+  },
+  "surrogate_parity": {
+    "accuracy": 0.959,
+    "agreement": 0.9610000252723694,
+    "model_size_mb": 0.19144439697265625
+  },
+  "blackbox_original": {
+    "FGSM": {
+      "clean": 0.986,
+      "adv": 0.438
+    },
+    "PGD": {
+      "clean": 0.986,
+      "adv": 0.91
+    },
+    "BIM": {
+      "clean": 0.986,
+      "adv": 0.91
+    },
+    "MIM": {
+      "clean": 0.986,
+      "adv": 0.946
+    },
+    "CW": {
+      "clean": 0.986,
+      "adv": 0.968
+    },
+    "EAD": {
+      "clean": 0.986,
+      "adv": 0.966
+    },
+    "FGSM+PGD": {
+      "clean": 0.986,
+      "adv": 0.986
+    },
+    "PGD+CW": {
+      "clean": 0.986,
+      "adv": 0.986
+    },
+    "BIM+MIM": {
+      "clean": 0.986,
+      "adv": 0.986
+    },
+    "AutoAttack": {
+      "clean": 0.986,
+      "adv": 0.986
+    }
+  },
+  "post_defense": {
+    "Baseline (Undefended)": {
+      "FGSM": 0.014,
+      "PGD": 0.282,
+      "BIM": 0.246,
+      "MIM": 0.666,
+      "CW": 0.486,
+      "EAD": 0.55,
+      "FGSM+PGD": 0.0,
+      "PGD+CW": 0.034,
+      "BIM+MIM": 0.008,
+      "AutoAttack": 0.0
+    },
+    "Adv Train Only": {
+      "FGSM": 0.466,
+      "PGD": 0.866,
+      "BIM": 0.85,
+      "MIM": 0.896,
+      "CW": 0.874,
+      "EAD": 0.866,
+      "FGSM+PGD": 0.308,
+      "PGD+CW": 0.576,
+      "BIM+MIM": 0.682,
+      "AutoAttack": 0.034
+    },
+    "JPEG Only": {
+      "FGSM": 0.97,
+      "PGD": 0.97,
+      "BIM": 0.97,
+      "MIM": 0.97,
+      "CW": 0.97,
+      "EAD": 0.97,
+      "FGSM+PGD": 0.97,
+      "PGD+CW": 0.97,
+      "BIM+MIM": 0.97,
+      "AutoAttack": 0.97
+    },
+    "Bit-depth Only": {
+      "FGSM": 0.968,
+      "PGD": 0.962,
+      "BIM": 0.962,
+      "MIM": 0.968,
+      "CW": 0.968,
+      "EAD": 0.968,
+      "FGSM+PGD": 0.97,
+      "PGD+CW": 0.968,
+      "BIM+MIM": 0.968,
+      "AutoAttack": 0.954
+    },
+    "JPEG + Adv Train": {
+      "FGSM": 0.986,
+      "PGD": 0.986,
+      "BIM": 0.986,
+      "MIM": 0.986,
+      "CW": 0.986,
+      "EAD": 0.986,
+      "FGSM+PGD": 0.986,
+      "PGD+CW": 0.986,
+      "BIM+MIM": 0.986,
+      "AutoAttack": 0.986
+    },
+    "Bit-depth + Adv Train": {
+      "FGSM": 0.984,
+      "PGD": 0.986,
+      "BIM": 0.982,
+      "MIM": 0.984,
+      "CW": 0.984,
+      "EAD": 0.984,
+      "FGSM+PGD": 0.988,
+      "PGD+CW": 0.984,
+      "BIM+MIM": 0.988,
+      "AutoAttack": 0.978
+    },
+    "Full Defense": {
+      "FGSM": 0.986,
+      "PGD": 0.986,
+      "BIM": 0.986,
+      "MIM": 0.986,
+      "CW": 0.986,
+      "EAD": 0.986,
+      "FGSM+PGD": 0.986,
+      "PGD+CW": 0.986,
+      "BIM+MIM": 0.986,
+      "AutoAttack": 0.986
+    }
+  },
+  "adaptive_attacks": {
+    "BPDA": 0.986,
+    "EOT": 0.986
+  },
+  "defense_transfer": {
+    "blackbox_clean": 0.9900000095367432,
+    "blackbox_from_original_surrogate": 0.8999999761581421,
+    "blackbox_from_defended_surrogate": 0.9900000095367432,
+    "transfer_improvement": 0.09000003337860107
+  },
+  "computational_costs": {
+    "total_queries": 239200,
+    "generator_training_time_sec": 37.464787006378174,
+    "adversarial_training_time_sec": 25.609151601791382,
+    "original_inference_latency_ms": 0.31661272048950195,
+    "defended_inference_latency_ms": 4.788787364959717,
+    "latency_overhead_percent": 1412.5063066183725,
+    "original_model_size_mb": 0.19144439697265625,
+    "defended_model_size_mb": 0.19144439697265625,
+    "robustness_gain_per_query": 3.1772575250836103e-07
+  },
+  "statistical_tests": {
+    "mean_original": 0.9726000000000002,
+    "mean_defended": 0.9854000000000002,
+    "95_ci_lower": 0.9824000000000003,
+    "95_ci_upper": 0.9882000000000001,
+    "t_statistic": 5.562827962920925,
+    "p_value": 2.2626603835400898e-07,
+    "is_significant": true,
+    "cohens_d": 0.6841496861449374,
+    "bonferroni_corrected_alpha": 0.005,
+    "is_significant_bonferroni": true,
+    "n_comparisons": 10
+  },
+  "ablation_study": {
+    "Baseline (Undefended)": {
+      "PGD": 0.282,
+      "FGSM": 0.014,
+      "CW": 0.486,
+      "AutoAttack": 0.0
+    },
+    "Adv Train Only": {
+      "PGD": 0.866,
+      "FGSM": 0.466,
+      "CW": 0.874,
+      "AutoAttack": 0.034
+    },
+    "JPEG Only": {
+      "PGD": 0.97,
+      "FGSM": 0.97,
+      "CW": 0.97,
+      "AutoAttack": 0.97
+    },
+    "Bit-depth Only": {
+      "PGD": 0.962,
+      "FGSM": 0.968,
+      "CW": 0.968,
+      "AutoAttack": 0.954
+    },
+    "JPEG + Adv Train": {
+      "PGD": 0.986,
+      "FGSM": 0.986,
+      "CW": 0.986,
+      "AutoAttack": 0.986
+    },
+    "Bit-depth + Adv Train": {
+      "PGD": 0.986,
+      "FGSM": 0.984,
+      "CW": 0.984,
+      "AutoAttack": 0.978
+    },
+    "Full Defense": {
+      "PGD": 0.986,
+      "FGSM": 0.986,
+      "CW": 0.986,
+      "AutoAttack": 0.986
+    }
+  }
+}

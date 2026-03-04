@@ -1,0 +1,114 @@
+====================================================================================================
+BLACK-BOX NEURAL NETWORK HARDENING - COMPREHENSIVE RESULTS SUMMARY
+Dataset: MNIST
+Timestamp: 20260217_010202
+====================================================================================================
+
+SURROGATE MODEL FIDELITY
+----------------------------------------------------------------------------------------------------
+Surrogate Test Accuracy: 0.9560
+Surrogate-BlackBox Agreement: 0.9560
+Model Size: 0.19 MB
+
+PRE-DEFENSE PERFORMANCE
+----------------------------------------------------------------------------------------------------
+  FGSM                 Clean: 0.9640  Adversarial: 0.0160
+  PGD                  Clean: 0.9640  Adversarial: 0.1300
+  BIM                  Clean: 0.9640  Adversarial: 0.1380
+  MIM                  Clean: 0.9640  Adversarial: 0.6340
+  CW                   Clean: 0.9640  Adversarial: 0.3680
+  EAD                  Clean: 0.9640  Adversarial: 0.3700
+  FGSM+PGD             Clean: 0.9640  Adversarial: 0.0000
+  PGD+CW               Clean: 0.9640  Adversarial: 0.0120
+  BIM+MIM              Clean: 0.9640  Adversarial: 0.0020
+  AutoAttack           Clean: 0.9640  Adversarial: 0.0000
+
+POST-DEFENSE PERFORMANCE (Full Defense)
+----------------------------------------------------------------------------------------------------
+  FGSM                 Hardened: 0.9880  Improvement: +0.9720
+  PGD                  Hardened: 0.9880  Improvement: +0.8580
+  BIM                  Hardened: 0.9880  Improvement: +0.8500
+  MIM                  Hardened: 0.9880  Improvement: +0.3540
+  CW                   Hardened: 0.9880  Improvement: +0.6200
+  EAD                  Hardened: 0.9880  Improvement: +0.6180
+  FGSM+PGD             Hardened: 0.9880  Improvement: +0.9880
+  PGD+CW               Hardened: 0.9880  Improvement: +0.9760
+  BIM+MIM              Hardened: 0.9880  Improvement: +0.9860
+  AutoAttack           Hardened: 0.9880  Improvement: +0.9880
+
+ADAPTIVE ATTACK RESULTS
+----------------------------------------------------------------------------------------------------
+  BPDA                 0.9880
+  EOT                  0.9880
+
+DEFENSE TRANSFER TO ORIGINAL BLACK-BOX
+----------------------------------------------------------------------------------------------------
+  Clean Accuracy: 0.9900
+  PGD from Original Surrogate: 0.9500
+  PGD from Defended Surrogate: 0.9900
+  Transfer Improvement: +0.0400
+
+COMPUTATIONAL COSTS
+----------------------------------------------------------------------------------------------------
+  Total Queries: 239,200
+  Generator Training Time: 45.06 sec
+  Adversarial Training Time: 26.35 sec
+  Original Inference Latency: 0.28 ms
+  Defended Inference Latency: 4.75 ms
+  Latency Overhead: 1572.84%
+  Original Model Size: 0.19 MB
+  Defended Model Size: 0.19 MB
+
+STATISTICAL SIGNIFICANCE TESTING
+----------------------------------------------------------------------------------------------------
+  Mean Original Accuracy: 0.9696
+  Mean Defended Accuracy: 0.9876
+  95% Confidence Interval: [0.9846, 0.9904]
+  t-statistic: 8.9104
+  p-value: 0.000000
+  Significant (p<0.05): True
+  Bonferroni Corrected Alpha: 0.005000
+  Significant (Bonferroni): True
+  Cohen's d Effect Size: 1.0588
+
+ABLATION STUDY
+----------------------------------------------------------------------------------------------------
+  Baseline (Undefended):
+    PGD: 0.1220
+    FGSM: 0.0160
+    CW: 0.3680
+    AutoAttack: 0.0000
+  Adv Train Only:
+    PGD: 0.8520
+    FGSM: 0.4940
+    CW: 0.8760
+    AutoAttack: 0.0360
+  JPEG Only:
+    PGD: 0.9640
+    FGSM: 0.9640
+    CW: 0.9640
+    AutoAttack: 0.9640
+  Bit-depth Only:
+    PGD: 0.9420
+    FGSM: 0.9660
+    CW: 0.9660
+    AutoAttack: 0.9400
+  JPEG + Adv Train:
+    PGD: 0.9800
+    FGSM: 0.9800
+    CW: 0.9800
+    AutoAttack: 0.9800
+  Bit-depth + Adv Train:
+    PGD: 0.9780
+    FGSM: 0.9840
+    CW: 0.9840
+    AutoAttack: 0.9720
+  Full Defense:
+    PGD: 0.9880
+    FGSM: 0.9880
+    CW: 0.9880
+    AutoAttack: 0.9880
+
+====================================================================================================
+END OF REPORT
+====================================================================================================

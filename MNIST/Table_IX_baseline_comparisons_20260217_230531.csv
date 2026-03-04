@@ -1,0 +1,8 @@
+Method,Clean,PGD,FGSM,AutoAttack
+Baseline (Undefended),0.0000,0.0000,0.0000
+Adv Train Only,0.0000,0.5260,0.0000
+JPEG Only,0.9700,0.9700,0.9700
+Bit-depth Only,0.9620,0.9680,0.9420
+JPEG + Adv Train,0.9600,0.9600,0.9600
+Bit-depth + Adv Train,0.9600,0.9720,0.9520
+Full Defense,0.9600,0.9600,0.9600

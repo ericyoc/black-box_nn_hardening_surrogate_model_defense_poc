@@ -1,0 +1,7 @@
+Attack,Black-Box (Original),Defended Surrogate,Improvement
+FGSM,0.9860,0.9860,+0.0000
+PGD,0.9860,0.9860,+0.0000
+BIM,0.9860,0.9860,+0.0000
+MIM,0.9860,0.9860,+0.0000
+CW,0.9860,0.9860,+0.0000
+EAD,0.9860,0.9860,+0.0000

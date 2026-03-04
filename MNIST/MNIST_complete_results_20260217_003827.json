@@ -1,0 +1,178 @@
+{
+  "dataset": "MNIST",
+  "timestamp": "20260217_003827",
+  "configuration": {
+    "num_classes": 10,
+    "nz": 64,
+    "bootstrap_iterations": 300,
+    "synthetic_samples_per_class": 1000,
+    "surrogate_epochs": 20,
+    "adv_train_epochs": 5,
+    "adv_eps": 0.25,
+    "test_eps": 0.3,
+    "batch_size": 64,
+    "test_subset_size": 1000,
+    "pgd_iters": 10
+  },
+  "surrogate_parity": {
+    "accuracy": 0.471,
+    "agreement": 0.4749999940395355,
+    "model_size_mb": 0.19144439697265625
+  },
+  "pre_defense": {
+    "FGSM": {
+      "clean": 0.502,
+      "adv": 0.0
+    },
+    "PGD": {
+      "clean": 0.502,
+      "adv": 0.004
+    },
+    "BIM": {
+      "clean": 0.502,
+      "adv": 0.002
+    },
+    "MIM": {
+      "clean": 0.502,
+      "adv": 0.036
+    },
+    "CW": {
+      "clean": 0.502,
+      "adv": 0.228
+    },
+    "EAD": {
+      "clean": 0.502,
+      "adv": 0.254
+    },
+    "FGSM+PGD": {
+      "clean": 0.502,
+      "adv": 0.0
+    },
+    "PGD+CW": {
+      "clean": 0.502,
+      "adv": 0.0
+    },
+    "BIM+MIM": {
+      "clean": 0.502,
+      "adv": 0.0
+    },
+    "AutoAttack": {
+      "clean": 0.502,
+      "adv": 0.0
+    }
+  },
+  "post_defense": {
+    "Baseline (Undefended)": {
+      "FGSM": 0.0,
+      "PGD": 0.002,
+      "BIM": 0.0,
+      "MIM": 0.036,
+      "CW": 0.228,
+      "EAD": 0.254,
+      "FGSM+PGD": 0.0,
+      "PGD+CW": 0.0,
+      "BIM+MIM": 0.0,
+      "AutoAttack": 0.0
+    },
+    "Adv Train Only": {
+      "FGSM": 0.504,
+      "PGD": 0.862,
+      "BIM": 0.85,
+      "MIM": 0.896,
+      "CW": 0.868,
+      "EAD": 0.878,
+      "FGSM+PGD": 0.284,
+      "PGD+CW": 0.572,
+      "BIM+MIM": 0.676,
+      "AutoAttack": 0.008
+    },
+    "JPEG Only": {
+      "FGSM": 0.498,
+      "PGD": 0.498,
+      "BIM": 0.498,
+      "MIM": 0.498,
+      "CW": 0.498,
+      "EAD": 0.498,
+      "FGSM+PGD": 0.498,
+      "PGD+CW": 0.498,
+      "BIM+MIM": 0.498,
+      "AutoAttack": 0.498
+    },
+    "Bit-depth Only": {
+      "FGSM": 0.502,
+      "PGD": 0.488,
+      "BIM": 0.492,
+      "MIM": 0.502,
+      "CW": 0.502,
+      "EAD": 0.502,
+      "FGSM+PGD": 0.504,
+      "PGD+CW": 0.486,
+      "BIM+MIM": 0.496,
+      "AutoAttack": 0.412
+    },
+    "JPEG + Adv Train": {
+      "FGSM": 0.986,
+      "PGD": 0.986,
+      "BIM": 0.986,
+      "MIM": 0.986,
+      "CW": 0.986,
+      "EAD": 0.986,
+      "FGSM+PGD": 0.986,
+      "PGD+CW": 0.986,
+      "BIM+MIM": 0.986,
+      "AutoAttack": 0.986
+    },
+    "Bit-depth + Adv Train": {
+      "FGSM": 0.984,
+      "PGD": 0.972,
+      "BIM": 0.978,
+      "MIM": 0.984,
+      "CW": 0.984,
+      "EAD": 0.984,
+      "FGSM+PGD": 0.982,
+      "PGD+CW": 0.978,
+      "BIM+MIM": 0.984,
+      "AutoAttack": 0.97
+    },
+    "Full Defense": {
+      "FGSM": 0.986,
+      "PGD": 0.986,
+      "BIM": 0.986,
+      "MIM": 0.986,
+      "CW": 0.986,
+      "EAD": 0.986,
+      "FGSM+PGD": 0.986,
+      "PGD+CW": 0.986,
+      "BIM+MIM": 0.986,
+      "AutoAttack": 0.986
+    }
+  },
+  "adaptive_attacks": {
+    "BPDA": 0.986,
+    "EOT": 0.986
+  },
+  "defense_transfer": {
+    "blackbox_clean": 0.9900000095367432,
+    "blackbox_from_original_surrogate": 0.9800000190734863,
+    "blackbox_from_defended_surrogate": 0.9900000095367432,
+    "transfer_improvement": 0.009999990463256836
+  },
+  "computational_costs": {
+    "total_queries": 219200,
+    "generator_training_time_sec": 39.5472207069397,
+    "adversarial_training_time_sec": 25.99196434020996,
+    "original_inference_latency_ms": 0.328826904296875,
+    "defended_inference_latency_ms": 4.882709980010986,
+    "latency_overhead_percent": 1384.8876160092807,
+    "original_model_size_mb": 0.19144439697265625,
+    "defended_model_size_mb": 0.19144439697265625,
+    "robustness_gain_per_query": 4.47992700729927e-06
+  },
+  "statistical_tests": {
+    "mean_original": 0.4978000000000001,
+    "mean_defended": 0.9844000000000003,
+    "95_ci_lower": 0.9816000000000001,
+    "95_ci_upper": 0.9870000000000003,
+    "t_statistic": 93.10028844513926,
+    "p_value": 3.304340337894262e-98,
+    "is_significant": 
